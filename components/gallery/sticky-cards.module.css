@@ -1,0 +1,107 @@
+.gallery {
+  --wide: min(96vw, 144svh, 1600px);
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  padding: 48px 0;
+  background: white;
+  color: #542431;
+  font:
+    400 clamp(23px, 3.5svh, 38px)/1.2 var(--font-cormorant),
+    serif;
+}
+.gallery header h2 {
+  margin: 0;
+  color: inherit;
+  font:
+    400 clamp(40px, 8svh, 86px)/1.15 var(--font-great-vibes),
+    serif;
+}
+.stage {
+  margin: 40px auto;
+  width: var(--wide);
+}
+.stage figure {
+  scroll-snap-align: none;
+  position: relative;
+  margin: 0;
+  width: 100%;
+}
+.frame {
+  aspect-ratio: 160/74;
+  border-radius: clamp(10px, 1.6vw, 24px);
+  box-shadow: 0 12px 22px -14px rgb(39 25 20 / 28%);
+  overflow: hidden;
+  background: #f4f1ee;
+}
+.frame button,
+.stage .frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  padding: 0;
+}
+.frame button:focus-visible {
+  outline-offset: -6px;
+}
+.stage figcaption {
+  font: inherit;
+  margin: 20px auto 36px;
+}
+.status,
+.stacked figcaption {
+  display: none;
+}
+
+.stacked {
+  height: 100svh;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: min(5svh, 52px);
+  padding: 0;
+}
+.stacked .stage {
+  position: relative;
+  margin: 0;
+  aspect-ratio: 160/74;
+}
+.stacked .viewport,
+.stacked figure {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: clamp(10px, 1.6vw, 24px);
+}
+.stacked figure {
+  will-change: transform;
+}
+.stacked .status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: var(--wide);
+  padding: 0 1%;
+  gap: 12px;
+}
+@media (max-height: 560px) {
+  .gallery {
+    --wide: min(96vw, 118svh);
+    font-size: 19px;
+  }
+  .gallery header h2 {
+    font-size: 8svh;
+  }
+  .stacked {
+    gap: 6svh;
+  }
+}
+.progress {
+  font:
+    500 clamp(12px, 1.6svh, 17px) var(--font-jost),
+    sans-serif;
+  letter-spacing: 0.13em;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}

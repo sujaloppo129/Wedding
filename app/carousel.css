@@ -1,0 +1,50 @@
+/* Limit Tailwind to the supplied carousel. Keep the site's existing base styles. */
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' source(none);
+@source '../components/CircularCarousel.tsx';
+
+.carouselFrame {
+  max-width: 1360px;
+  margin: auto;
+  height: clamp(360px, 74vw, 610px);
+  position: relative;
+}
+.carouselFrame [data-cc-index] img {
+  max-width: none;
+}
+.carouselFrame [aria-roledescription='carousel']:focus-visible {
+  outline: 2px solid #95672d;
+  outline-offset: -4px;
+}
+.carouselFrame [data-caption] {
+  color: var(--wine);
+  font: italic clamp(1.25rem, 2vw, 1.55rem)/1.25 var(--serif);
+}
+.carouselFrame [data-count] {
+  color: #644b32;
+  opacity: 1;
+  font-size: 0.8rem;
+  line-height: 1;
+}
+.carouselControls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+}
+.carouselControls button {
+  display: grid;
+  place-items: center;
+}
+.carouselControls .round:hover {
+  background: #f5e8d3;
+}
+@media (prefers-reduced-motion: reduce) {
+  .carouselControls .toggle {
+    display: none;
+  }
+}
+
+.carouselFrame img[src$='/palace.webp'] {
+  object-position: left center;
+}

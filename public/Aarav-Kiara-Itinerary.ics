@@ -1,0 +1,100 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aarav and Kiara//Wedding//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:ak-20270211-0900-ganesh-sthapana@aarav-kiara.invalid
+DTSTAMP:20261213T060352Z
+DTSTART:20270211T033000Z
+DTEND:20270211T063000Z
+SUMMARY:Aarav & Kiara · Ganesh Sthapana
+LOCATION:Mehta Residence\, 24\, Shantivan Bungalows\, Satellite\, Ahmedabad
+  380015
+DESCRIPTION:Dress code · Traditional Indian\nTheme · Saffron\n9:00 AM –
+  12:00 PM IST\nhttps://www.google.com/maps/search/?api=1&query=24%2C%20Sha
+ ntivan%20Bungalows%2C%20Satellite%2C%20Ahmedabad%20380015
+END:VEVENT
+BEGIN:VEVENT
+UID:ak-20270211-1600-mehendi@aarav-kiara.invalid
+DTSTAMP:20261213T060352Z
+DTSTART:20270211T103000Z
+DTEND:20270211T143000Z
+SUMMARY:Aarav & Kiara · Mehendi
+LOCATION:The Mango Courtyard\, Sindhu Bhavan Road\, Bodakdev\, Ahmedabad 38
+ 0054
+DESCRIPTION:Dress code · Boho Ethnic\nTheme · Olive Green\n4:00 PM – 8:
+ 00 PM IST\nhttps://www.google.com/maps/search/?api=1&query=Sindhu%20Bhavan
+ %20Road%2C%20Bodakdev%2C%20Ahmedabad%20380054
+END:VEVENT
+BEGIN:VEVENT
+UID:ak-20270212-1000-haldi@aarav-kiara.invalid
+DTSTAMP:20261213T060352Z
+DTSTART:20270212T043000Z
+DTEND:20270212T073000Z
+SUMMARY:Aarav & Kiara · Haldi
+LOCATION:The Royal Aangan Gardens\, Thol Lake Road\, Shilaj\, Ahmedabad 380
+ 059
+DESCRIPTION:Dress code · Yellow & White\nTheme · Marigold\n10:00 AM – 1
+ :00 PM IST\nhttps://www.google.com/maps/search/?api=1&query=Thol%20Lake%20
+ Road%2C%20Shilaj%2C%20Ahmedabad%20380059
+END:VEVENT
+BEGIN:VEVENT
+UID:ak-20270212-1900-sangeet@aarav-kiara.invalid
+DTSTAMP:20261213T060352Z
+DTSTART:20270212T133000Z
+DTEND:20270212T180000Z
+SUMMARY:Aarav & Kiara · Sangeet
+LOCATION:The Crystal Ballroom\, SG Highway\, Thaltej\, Ahmedabad 380054
+DESCRIPTION:Dress code · Indo-Western\nTheme · Midnight Blue\n7:00 PM –
+  11:30 PM IST\nhttps://www.google.com/maps/search/?api=1&query=SG%20Highwa
+ y%2C%20Thaltej%2C%20Ahmedabad%20380054
+END:VEVENT
+BEGIN:VEVENT
+UID:ak-20270213-1900-cocktail-night@aarav-kiara.invalid
+DTSTAMP:20261213T060352Z
+DTSTART:20270213T133000Z
+DTEND:20270213T180000Z
+SUMMARY:Aarav & Kiara · Cocktail Night
+LOCATION:The Moonlight Terrace\, Science City Road\, Sola\, Ahmedabad 38006
+ 0
+DESCRIPTION:Dress code · Western Formal\nTheme · Champagne\n7:00 PM – 1
+ 1:30 PM IST\nhttps://www.google.com/maps/search/?api=1&query=Science%20Cit
+ y%20Road%2C%20Sola%2C%20Ahmedabad%20380060
+END:VEVENT
+BEGIN:VEVENT
+UID:ak-20270214-1600-baraat@aarav-kiara.invalid
+DTSTAMP:20261213T060352Z
+DTSTART:20270214T103000Z
+DTEND:20270214T120000Z
+SUMMARY:Aarav & Kiara · Baraat
+LOCATION:Royal Palace Entrance\, Thol Lake Road\, Shilaj\, Ahmedabad 380059
+DESCRIPTION:Dress code · Royal Ethnic\nTheme · Burgundy\n4:00 PM – 5:30
+  PM IST\nhttps://www.google.com/maps/search/?api=1&query=Thol%20Lake%20Roa
+ d%2C%20Shilaj%2C%20Ahmedabad%20380059
+END:VEVENT
+BEGIN:VEVENT
+UID:ak-20270214-1800-wedding-ceremony@aarav-kiara.invalid
+DTSTAMP:20261213T060352Z
+DTSTART:20270214T123000Z
+DTEND:20270214T170000Z
+SUMMARY:Aarav & Kiara · Wedding Ceremony
+LOCATION:The Royal Aangan Palace\, Near Thol Lake Road\, Shilaj\, Ahmedabad
+ \, Gujarat 380059\, India
+DESCRIPTION:Dress code · Royal Traditional\nTheme · Ivory & Red\n6:00 PM 
+ – 10:30 PM IST\nhttps://www.google.com/maps/search/?api=1&query=Near%20T
+ hol%20Lake%20Road%2C%20Shilaj%2C%20Ahmedabad%2C%20Gujarat%20380059%2C%20In
+ dia
+END:VEVENT
+BEGIN:VEVENT
+UID:ak-20270215-1900-reception@aarav-kiara.invalid
+DTSTAMP:20261213T060352Z
+DTSTART:20270215T133000Z
+DTEND:20270215T173000Z
+SUMMARY:Aarav & Kiara · Reception
+LOCATION:The Grand Imperial\, Corporate Road\, Prahlad Nagar\, Ahmedabad 38
+ 0015
+DESCRIPTION:Dress code · Elegant Formal\nTheme · Rose Gold\n7:00 PM – 1
+ 1:00 PM IST\nhttps://www.google.com/maps/search/?api=1&query=Corporate%20R
+ oad%2C%20Prahlad%20Nagar%2C%20Ahmedabad%20380015
+END:VEVENT
+END:VCALENDAR
